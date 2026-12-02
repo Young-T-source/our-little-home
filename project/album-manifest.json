@@ -1,0 +1,258 @@
+{
+  "version": 11,
+  "title": "一张照片，二十八句心意",
+  "description": "同一张我的夫人的照片，配二十八句相遇与未来小家的心意；这是对未来的期待，不是过去的时间线。",
+  "chapters": [
+    {
+      "id": "first",
+      "title": "幸而相遇",
+      "period": "亿万人海，幸好遇见"
+    },
+    {
+      "id": "campus",
+      "title": "慢慢相识",
+      "period": "把了解，留给相处"
+    },
+    {
+      "id": "outing",
+      "title": "一起看风景",
+      "period": "下一段路，一起出发"
+    },
+    {
+      "id": "everyday",
+      "title": "小家的日常",
+      "period": "把寻常，过得暖一点"
+    },
+    {
+      "id": "winter",
+      "title": "为你留灯",
+      "period": "灯火，是回家的方向"
+    },
+    {
+      "id": "summer",
+      "title": "认真相守",
+      "period": "让珍惜，成为日常"
+    },
+    {
+      "id": "keepsakes",
+      "title": "写向未来",
+      "period": "把下一页，留给我们"
+    }
+  ],
+  "photos": [
+    {
+      "id": "photo-01",
+      "assetId": "photo-01",
+      "chapter": "first",
+      "title": "亿万人海，幸而相遇",
+      "caption": "我的夫人，世界那么大，能够与你相遇、相识，是我想认真珍藏的幸运。",
+      "invitation": true,
+      "sky": true
+    },
+    {
+      "id": "photo-02",
+      "assetId": "photo-01",
+      "chapter": "first",
+      "title": "因为认识你",
+      "caption": "许多原本普通的以后，因为认识了我的夫人，开始变得值得期待。",
+      "invitation": true
+    },
+    {
+      "id": "photo-03",
+      "assetId": "photo-01",
+      "chapter": "first",
+      "title": "这一张，认真收好",
+      "caption": "把我的夫人的这张照片放进小屋，也把眼前这份心意，认认真真留在这里。"
+    },
+    {
+      "id": "photo-04",
+      "assetId": "photo-01",
+      "chapter": "first",
+      "title": "相遇之后",
+      "caption": "相遇之后，想再多了解一点，再多靠近一点，让熟悉慢慢长成安心。"
+    },
+    {
+      "id": "photo-05",
+      "assetId": "photo-01",
+      "chapter": "campus",
+      "title": "想听你慢慢说",
+      "caption": "想听我的夫人讲喜欢的事，也想听那些说不清的小烦恼。话可以慢慢说，我会认真听。",
+      "invitation": true,
+      "sky": true
+    },
+    {
+      "id": "photo-06",
+      "assetId": "photo-01",
+      "chapter": "campus",
+      "title": "记住一点小事",
+      "caption": "想在一次次相处里，记住你喜欢的口味、习惯和天气，把关心放得更具体一点。",
+      "invitation": true
+    },
+    {
+      "id": "photo-07",
+      "assetId": "photo-01",
+      "chapter": "campus",
+      "title": "自在的模样",
+      "caption": "愿我的夫人在我身边，能够舒舒服服地做自己。有话便说，累了便歇一会儿。"
+    },
+    {
+      "id": "photo-08",
+      "assetId": "photo-01",
+      "chapter": "campus",
+      "title": "给了解一些时间",
+      "caption": "认识一个人，是一件值得耐心的事。想把时间留出来，慢慢认识更多的你。"
+    },
+    {
+      "id": "photo-09",
+      "assetId": "photo-01",
+      "chapter": "outing",
+      "title": "下一段路，一起",
+      "caption": "想和我的夫人去看远一点的风景，也想认真走好门前那段小小的路。",
+      "invitation": true,
+      "sky": true
+    },
+    {
+      "id": "photo-10",
+      "assetId": "photo-01",
+      "chapter": "outing",
+      "title": "在街角停一停",
+      "caption": "走到喜欢的街角，就停一停。买一点想吃的东西，让出门的日子也留些从容。",
+      "invitation": true
+    },
+    {
+      "id": "photo-11",
+      "assetId": "photo-01",
+      "chapter": "outing",
+      "title": "累了，就坐一会儿",
+      "caption": "长椅留着歇脚的位置。走得慢一些也很好，想照顾好并肩的我的夫人。"
+    },
+    {
+      "id": "photo-12",
+      "assetId": "photo-01",
+      "chapter": "outing",
+      "title": "把风景带回家",
+      "caption": "愿以后有更多属于我们的照片。看过的风景，可以在回家后，一页一页慢慢翻。"
+    },
+    {
+      "id": "photo-13",
+      "assetId": "photo-01",
+      "chapter": "everyday",
+      "title": "桌边的两个位置",
+      "caption": "一张桌子，两把椅子。想与我的夫人坐下来，商量晚饭，也说说今天。",
+      "invitation": true,
+      "sky": true
+    },
+    {
+      "id": "photo-14",
+      "assetId": "photo-01",
+      "chapter": "everyday",
+      "title": "热饭，慢慢吃",
+      "caption": "往后想一起照顾好胃口，忙的时候也记得吃饭。有余力的时候，就多做一道喜欢的菜。"
+    },
+    {
+      "id": "photo-15",
+      "assetId": "photo-01",
+      "chapter": "everyday",
+      "title": "各做各的，也安心",
+      "caption": "我的夫人看书，我做自己的事。偶尔抬头便能看见彼此，也是很好的一个下午。"
+    },
+    {
+      "id": "photo-16",
+      "assetId": "photo-01",
+      "chapter": "everyday",
+      "title": "普通的一天",
+      "caption": "没有特别安排的一天，也想和你认真过。收好碗筷，再一起散一小会儿步。"
+    },
+    {
+      "id": "photo-17",
+      "assetId": "photo-01",
+      "chapter": "winter",
+      "title": "为你留一盏灯",
+      "caption": "我的夫人，愿往后的家，有一盏熟悉的灯，也有一句让人放心的“回来啦”。",
+      "invitation": true,
+      "sky": true
+    },
+    {
+      "id": "photo-18",
+      "assetId": "photo-01",
+      "chapter": "winter",
+      "title": "窗外落雪，屋里暖着",
+      "caption": "雪可以慢慢落，茶可以慢慢喝。想和我的夫人在灯下，度过许多个安静的夜晚。"
+    },
+    {
+      "id": "photo-19",
+      "assetId": "photo-01",
+      "chapter": "winter",
+      "title": "疲惫也有地方放",
+      "caption": "累的时候就先歇着。愿小家能接住一句“今天有点累”，也留得下安静相伴的时间。"
+    },
+    {
+      "id": "photo-20",
+      "assetId": "photo-01",
+      "chapter": "winter",
+      "title": "同一个屋檐下",
+      "caption": "去过远方之后，仍想与我的夫人回到同一个屋檐下，把行李放好，把日子接着过。"
+    },
+    {
+      "id": "photo-21",
+      "assetId": "photo-01",
+      "chapter": "summer",
+      "title": "把喜欢做成小事",
+      "caption": "把说过的话记住，把答应的事做好。想让我的夫人看见，喜欢也在每天的行动里。",
+      "invitation": true,
+      "sky": true
+    },
+    {
+      "id": "photo-22",
+      "assetId": "photo-01",
+      "chapter": "summer",
+      "title": "先听懂，再商量",
+      "caption": "若有意见不同的时候，愿我们先坐下来，把话听完整，再一起找办法。"
+    },
+    {
+      "id": "photo-23",
+      "assetId": "photo-01",
+      "chapter": "summer",
+      "title": "留得下各自的自在",
+      "caption": "想陪我的夫人，也想支持你自己的喜欢。愿两个人的小家，有相伴，也有自在。"
+    },
+    {
+      "id": "photo-24",
+      "assetId": "photo-01",
+      "chapter": "summer",
+      "title": "把日子过得可靠",
+      "caption": "心动很美，可靠也很珍贵。愿意一点点学着照顾彼此，让寻常的日子更踏实。"
+    },
+    {
+      "id": "photo-25",
+      "assetId": "photo-01",
+      "chapter": "keepsakes",
+      "title": "一起添上的以后",
+      "caption": "我的夫人，这间小屋先装着期待。往后想与你商量着，把真正的家慢慢建好。",
+      "invitation": true,
+      "sky": true
+    },
+    {
+      "id": "photo-26",
+      "assetId": "photo-01",
+      "chapter": "keepsakes",
+      "title": "留给我们的空白",
+      "caption": "书里还有空白，墙上也可以添新的照片。许多还未发生的日子，想和你一起留下。"
+    },
+    {
+      "id": "photo-27",
+      "assetId": "photo-01",
+      "chapter": "keepsakes",
+      "title": "一张照片，二十八句心意",
+      "caption": "同一张我的夫人的照片，写下二十八句期待。更多真实的画面，留给我们往后一起拍。"
+    },
+    {
+      "id": "photo-28",
+      "assetId": "photo-01",
+      "chapter": "keepsakes",
+      "title": "幸好遇见，愿有归处",
+      "caption": "亿万人海，幸好我们遇见。愿这份幸运，慢慢长成有灯火、有笑意的两个人的家。",
+      "sky": true
+    }
+  ]
+}

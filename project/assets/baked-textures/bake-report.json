@@ -1,0 +1,793 @@
+{
+  "source": "src/textures.js",
+  "sourceSha256": "124285e131a822574fdc0cc2d7bc39e80cb53fbb199b71858d0554dd83ba249c",
+  "elapsedSeconds": 15.35,
+  "textureCount": 29,
+  "pngBytes": 3997071,
+  "moduleBytes": 1001602,
+  "maps": [
+    {
+      "key": "log.map",
+      "png": "log-map.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 170922,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          2,
+          2
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "log.normalMap",
+      "png": "log-normalMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 122580,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          2,
+          2
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "floor.map",
+      "png": "floor-map.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 154532,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          4,
+          4
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "floor.normalMap",
+      "png": "floor-normalMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 123181,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          4,
+          4
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "darkWood.map",
+      "png": "darkWood-map.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 135503,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          2,
+          2
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "darkWood.normalMap",
+      "png": "darkWood-normalMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 122275,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          2,
+          2
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "stone.map",
+      "png": "stone-map.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 308274,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          2.2,
+          2.2
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "stone.normalMap",
+      "png": "stone-normalMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 96240,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          2.2,
+          2.2
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "snow.map",
+      "png": "snow-map.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 266403,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          22,
+          22
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "snow.normalMap",
+      "png": "snow-normalMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 426521,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          22,
+          22
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "snow.roughnessMap",
+      "png": "snow-roughnessMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 217667,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          22,
+          22
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "roof.map",
+      "png": "roof-map.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 269324,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          5,
+          5
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "roof.normalMap",
+      "png": "roof-normalMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 38051,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          5,
+          5
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "rug.map",
+      "png": "rug-map.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 373609,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "rug.normalMap",
+      "png": "rug-normalMap.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 507248,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "knitOchre.map",
+      "png": "knitOchre-map.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 30837,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          3,
+          3
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "knitOchre.normalMap",
+      "png": "knitOchre-normalMap.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 37186,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          3,
+          3
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "knitCream.map",
+      "png": "knitCream-map.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 29546,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          3,
+          3
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "knitCream.normalMap",
+      "png": "knitCream-normalMap.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 37797,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          3,
+          3
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "knitGreen.map",
+      "png": "knitGreen-map.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 26719,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          3,
+          3
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "knitGreen.normalMap",
+      "png": "knitGreen-normalMap.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 38763,
+      "props": {
+        "wrapS": 1000,
+        "wrapT": 1000,
+        "repeat": [
+          3,
+          3
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "frost",
+      "png": "frost.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 119623,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "smoke",
+      "png": "smoke.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 44135,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "glowWarm",
+      "png": "glowWarm.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 23798,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "glowSoft",
+      "png": "glowSoft.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 23008,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "lightPool",
+      "png": "lightPool.png",
+      "width": 256,
+      "height": 512,
+      "bytes": 30337,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "sign",
+      "png": "sign.png",
+      "width": 1536,
+      "height": 576,
+      "bytes": 206780,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 8,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "paintingA",
+      "png": "paintingA.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 8084,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    },
+    {
+      "key": "paintingB",
+      "png": "paintingB.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 8128,
+      "props": {
+        "wrapS": 1001,
+        "wrapT": 1001,
+        "repeat": [
+          1,
+          1
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "colorSpace": "srgb",
+        "anisotropy": 1,
+        "flipY": true,
+        "generateMipmaps": true,
+        "minFilter": 1008,
+        "magFilter": 1006,
+        "type": 1009,
+        "format": 1023
+      }
+    }
+  ]
+}

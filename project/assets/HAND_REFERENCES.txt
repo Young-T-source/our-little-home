@@ -1,0 +1,38 @@
+Home first-person hands / 
+
+The skin mesh, finger proportions, nail geometry, sleeve geometry, textures and
+gesture code in this project are original. No third-party character, FPS model,
+animation clip, sound or mesh was copied into the birthday page.
+
+Primary-source reference study:
+
+1. rdstrcorpse / FPS-animation-POC (MIT source), Godot procedural FPS animation
+   https://github.com/rdstrcorpse/FPS-animation-POC
+   Inspected Props/Door/Door.gd and Player/Scripts/PreCopyAttachment.gd:
+   https://github.com/rdstrcorpse/FPS-animation-POC/blob/main/Props/Door/Door.gd
+   https://github.com/rdstrcorpse/FPS-animation-POC/blob/main/Player/Scripts/PreCopyAttachment.gd
+   Design reference: select a leading/supporting hand per interaction; synchronize
+   object response to hand arrival; maintain a skeletal attachment at the target.
+   The repository describes itself as a proof of concept with known issues; it
+   was studied as a reference, not adopted as a production base.
+
+2. Footprintarts / ThreeJS_FPS_2.0 (MIT source)
+   https://github.com/Footprintarts/ThreeJS_FPS_2.0
+   Design reference: first-person viewmodel follows camera coordinates and action
+   timing, while the world retains independent collision and interaction logic.
+   Its external FPS Rig AKM asset is NOT included here.
+
+Implementation in this gift:
+- Blender voxel-unioned continuous anatomical skin; 19,900 vertices per hand.
+- 15-bone finger skeleton, smoothly blended root and joint weights.
+- Original delicate fair hand, translucent-looking nail plates, fine knit sleeves.
+- 4.8-second gesture, fifth-order minimum-jerk phase, shallow curved approach.
+- Right hand leads; left hand supports 0.16 seconds later and slightly lower.
+- Action contact at 1.72 seconds; finger settle and release precede withdrawal.
+- Sleeve connects wrist to solved elbow/shoulder behind the lower camera edge.
+
+Editable source: project/blender_assets/make_touch_hands.py
+Native Blender sculpt: Blender/Home_first_person_hands.blend
+Exact runtime pose: Blender/Home_touch_contact_scene.blend
+Runtime code: project/src/first-person-hands.js
+Verification: project/check-hands.cjs, Blender/hand_motion_audit.json

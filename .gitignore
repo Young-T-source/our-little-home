@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+/previews/
+/verification.json
+/deployment.json
+/给我的夫人的相遇雪夜.html
